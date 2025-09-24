@@ -1,0 +1,9 @@
+﻿Libraries used
+
+
+pandas== 2.2.2 #Data manipulation libraries
+numpy== 2.0.2 #numerical computations
+matplotlib== 3.10.0 #graphical visualisations
+seaborn== 0.13.2 #statistical data visualisations 
+scikit-learn== 1.6.1 #ML models and their evaluation tools
+joblib== 1.5.1 #To save ML models
